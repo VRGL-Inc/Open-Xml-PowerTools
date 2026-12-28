@@ -176,7 +176,7 @@ namespace OpenXmlPowerTools.Tests
         {
             var stream = new MemoryStream();
             WordprocessingDocument wordDocument = CreateWordprocessingDocument(stream, document);
-            wordDocument.Close();
+            wordDocument.Dispose();
 
             return new WmlDocument(fileName, stream);
         }

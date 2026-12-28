@@ -23,9 +23,9 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <DocumentFormatOpenXmlVersion>2.14.0</DocumentFormatOpenXmlVersion>
-    <SystemDrawingCommonVersion>4.7.0</SystemDrawingCommonVersion>
-    <SystemIOPackagingVersion>4.7.0</SystemIOPackagingVersion>
+    <DocumentFormatOpenXmlVersion>3.5.1</DocumentFormatOpenXmlVersion>
+    <SystemDrawingCommonVersion>4.7.2</SystemDrawingCommonVersion>
+    <SystemIOPackagingVersion>8.0.1</SystemIOPackagingVersion>
   </PropertyGroup>
 
   <Choose>
