@@ -32,9 +32,16 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/VRGL-Inc/Open-Xml-PowerTools</PackageProjectUrl>
     <RepositoryUrl>https://github.com/VRGL-Inc/Open-Xml-PowerTools</RepositoryUrl>
-    <AssemblyVersion>1.0.3.1</AssemblyVersion>
-    <FileVersion>1.0.3.1</FileVersion>
-    <Version>1.0.3.1</Version>
+    <AssemblyVersion>2.0.0.0</AssemblyVersion>
+    <FileVersion>2.0.0.0</FileVersion>
+    <Version>2.0.0</Version>
+    <!--
+      In Open XML SDK 3.x IdPartPair is a struct, so "pair != null" is always true and silently skips copying
+      parts (images, SmartArt, charts). CS8073 reports it, but only from warning level 5.
+      Check "pair.OpenXmlPart != null" instead.
+    -->
+    <WarningLevel>5</WarningLevel>
+    <WarningsAsErrors>$(WarningsAsErrors);CS8073</WarningsAsErrors>
   </PropertyGroup>
 
   <ItemGroup Condition=" '$(TargetFramework)' == 'netstandard2.0' ">
